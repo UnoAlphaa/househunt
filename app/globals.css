@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{background:#eef4f3;color:#223a3a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+input,select,textarea{outline:none}
